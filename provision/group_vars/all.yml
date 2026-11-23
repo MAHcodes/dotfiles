@@ -21,6 +21,7 @@ coprs:
   - pennbauman/ports
   - sneexy/zen-browser
   - yalter/niri
+  - zeno/scrcpy
 
 # --- Packages -----------------------------------------------
 # Seeded from: dnf repoquery --userinstalled --queryformat '%{name}\n' | sort -u
@@ -32,6 +33,8 @@ coprs:
 packages:
   - accountsservice
   - akmod-nvidia-580xx
+  - android-tools
+  - ansible
   - audit
   - authselect
   - bash
@@ -63,6 +66,7 @@ packages:
   - easyeffects
   - efibootmgr
   - fastfetch
+  - ffmpeg
   - filesystem
   - firefox
   - firewalld
@@ -79,6 +83,7 @@ packages:
   - grub2-tools-extra
   - grubby
   - hostname
+  - ImageMagick
   - iproute
   - iputils
   - iwlbluetooth-firmware
@@ -90,6 +95,8 @@ packages:
   - langpacks-en
   - less
   - lf
+  - libva-nvidia-driver
+  - libva-utils
   - libwayland-server
   - make
   - man-db
@@ -118,6 +125,7 @@ packages:
   - quickshell
   - rootfiles
   - rpm
+  - scrcpy
   - SDL2_mixer
   - SDL2_ttf
   - selinux-policy-targeted
