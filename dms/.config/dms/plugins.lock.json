@@ -8,7 +8,7 @@
     "dankKDEConnect": {
       "repo": "https://github.com/duxlabs-dev/dux-plugins",
       "path": "DankKDEConnect",
-      "commit": "00c43771d9fb3abdeda234a8196edea14d24f333"
+      "commit": "2a1d1e802d4d3730484b0040a3cee6dd836ba2b4"
     },
     "deviceBatteries": {
       "repo": "https://github.com/joshii-h/dms-device-batteries",
@@ -17,7 +17,7 @@
     "emojiPicker": {
       "repo": "https://github.com/hthienloc/dms-plugins",
       "path": "emojiPicker",
-      "commit": "b7d5dbff7b768b8500d8d57ca9bdb3cae8957159"
+      "commit": "3aee7ea78fe661e96daaf3cd3a072d1e2248e353"
     },
     "gameControllerBattery": {
       "repo": "https://github.com/Hujair/gameControllerBattery",
@@ -43,12 +43,12 @@
     "niriDS": {
       "repo": "https://github.com/hthienloc/dms-plugins",
       "path": "niriDS",
-      "commit": "b7d5dbff7b768b8500d8d57ca9bdb3cae8957159"
+      "commit": "3aee7ea78fe661e96daaf3cd3a072d1e2248e353"
     },
     "quickCapture": {
       "repo": "https://github.com/hthienloc/dms-plugins",
       "path": "quickCapture",
-      "commit": "b7d5dbff7b768b8500d8d57ca9bdb3cae8957159"
+      "commit": "3aee7ea78fe661e96daaf3cd3a072d1e2248e353"
     }
   }
 }

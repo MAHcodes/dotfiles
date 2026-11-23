@@ -7,6 +7,7 @@ fd = "latest"
 fzf = "latest"
 gh = "latest"
 go = "latest"
+java = "latest"
 just = "latest"
 lua = "latest"
 opencode = { version = "latest", allow_builds = ["@opencode/cli"] }

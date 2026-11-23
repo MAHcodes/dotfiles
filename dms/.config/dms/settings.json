@@ -43,7 +43,7 @@
           "showWorkspaceName": false,
           "showWorkspaceApps": false,
           "workspaceAppIconSizeOffset": 0,
-          "showOccupiedWorkspacesOnly": true,
+          "showOccupiedWorkspacesOnly": false,
           "maxWorkspaceIcons": 4,
           "workspaceFocusedBorderEnabled": false,
           "workspaceUnfocusedMonitorSeparateAppearance": false,
@@ -920,5 +920,6 @@
     }
   ],
   "lockScreenShowPowerActions": true,
-  "lockScreenVideoEnabled": false
+  "lockScreenVideoEnabled": false,
+  "osdMicMuteEnabled": true
 }

@@ -52,7 +52,8 @@
   },
   "networkIndicator": {
     "enabled": true,
-    "displayMode": "separate"
+    "displayMode": "separate",
+    "checkConnectivity": true
   },
   "emojiPicker": {
     "enabled": true,
@@ -291,7 +292,7 @@
   "whenPrayer": {
     "enabled": true,
     "showName": false,
-    "showTime": true,
+    "showTime": false,
     "showCountdown": false,
     "showCurrentPeriod": false,
     "use12H": false,

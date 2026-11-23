@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Aegis Authenticator
+Comment=Linux Desktop Client for Aegis 2FA Vaults
+Exec="/home/ali/Applications/Aegis-Authenticator-0.2.0-x86_64.AppImage" %U
+Icon=aegis-linux
+Terminal=false
+Categories=Utility;Security;
+Keywords=2FA;TOTP;HOTP;OTP;Aegis;Authenticator;
+StartupNotify=true
+X-AppImage-Version=0.2.0
