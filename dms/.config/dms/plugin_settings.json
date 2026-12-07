@@ -183,7 +183,7 @@
     ]
   },
   "musicTheme": {
-    "enabled": true,
+    "enabled": false,
     "matugenScheme": "scheme-vibrant",
     "holdMs": "-1",
     "debounceMs": "250"
@@ -333,6 +333,19 @@
     "enabled": false
   },
   "deviceBatteries": {
+    "enabled": false
+  },
+  "depthscape": {
+    "enabled": false
+  },
+  "screenkey": {
+    "enabled": true,
+    "visualizerEnabled": true
+  },
+  "audioOutputMonitor": {
+    "enabled": true
+  },
+  "audioDeck": {
     "enabled": true
   }
 }

@@ -3,21 +3,17 @@
   "plugins": {
     "calculator": {
       "repo": "https://github.com/rochacbruno/DankCalculator",
-      "commit": "a27b80ad8c3dd42da11af83461674fb362817515"
+      "commit": "de63b2a40b823d6c08fb17dcf772251cf697e1e6"
     },
     "dankKDEConnect": {
       "repo": "https://github.com/duxlabs-dev/dux-plugins",
       "path": "DankKDEConnect",
-      "commit": "2a1d1e802d4d3730484b0040a3cee6dd836ba2b4"
-    },
-    "deviceBatteries": {
-      "repo": "https://github.com/joshii-h/dms-device-batteries",
-      "commit": "0c5110eaecff56255b36a38bb6f1fb568cd66f14"
+      "commit": "f1a7714d97cca1da09d08ab488499a8d8a23794c"
     },
     "emojiPicker": {
       "repo": "https://github.com/hthienloc/dms-plugins",
       "path": "emojiPicker",
-      "commit": "3aee7ea78fe661e96daaf3cd3a072d1e2248e353"
+      "commit": "57e2d433a752066e8c859a87601248267a49a6f7"
     },
     "gameControllerBattery": {
       "repo": "https://github.com/Hujair/gameControllerBattery",
@@ -32,23 +28,19 @@
       "path": "plugin",
       "commit": "577d3d441f2435934cd5a8399c78a30f8ba731a7"
     },
-    "musicTheme": {
-      "repo": "https://github.com/felipeadeildo/dms-music-theme",
-      "commit": "70a916991118f2727c36c688478b990c1ea64d46"
-    },
     "networkIndicator": {
       "repo": "https://github.com/gemb0-0/Network-Indicator.git",
-      "commit": "7f5062350532495063e6c281e947d90cfecbeb37"
+      "commit": "93c80fafdd22483d0dd5381da5af0c2a3fa60874"
     },
     "niriDS": {
       "repo": "https://github.com/hthienloc/dms-plugins",
       "path": "niriDS",
-      "commit": "3aee7ea78fe661e96daaf3cd3a072d1e2248e353"
+      "commit": "57e2d433a752066e8c859a87601248267a49a6f7"
     },
     "quickCapture": {
       "repo": "https://github.com/hthienloc/dms-plugins",
       "path": "quickCapture",
-      "commit": "3aee7ea78fe661e96daaf3cd3a072d1e2248e353"
+      "commit": "57e2d433a752066e8c859a87601248267a49a6f7"
     }
   }
 }

@@ -12,8 +12,7 @@ alias twtui="taskwarrior-tui"
 alias :q="exit"
 
 # docker
-alias up="docker compose up -d"
-alias down="docker compose down"
+alias dc="docker compose"
 
 # eza
 if (( $+commands[eza] )); then

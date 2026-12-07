@@ -41,25 +41,19 @@
           "workspaceIndicatorRoundness": -1,
           "showWorkspaceIndex": false,
           "showWorkspaceName": false,
-          "showWorkspaceApps": false,
+          "showWorkspaceApps": true,
           "workspaceAppIconSizeOffset": 0,
-          "showOccupiedWorkspacesOnly": false,
-          "maxWorkspaceIcons": 4,
+          "showOccupiedWorkspacesOnly": true,
+          "maxWorkspaceIcons": 3,
           "workspaceFocusedBorderEnabled": false,
           "workspaceUnfocusedMonitorSeparateAppearance": false,
           "showWorkspacePadding": false,
-          "groupWorkspaceApps": true,
+          "groupWorkspaceApps": false,
           "workspaceActiveAppHighlightEnabled": false,
-          "workspaceUnfocusedAppsFullOpacity": true,
+          "workspaceUnfocusedAppsFullOpacity": false,
           "workspaceFollowFocus": false,
-          "reverseScrolling": false
-        },
-        {
-          "id": "runningApps",
-          "enabled": true,
-          "runningAppsCompactMode": false,
-          "background": false,
-          "runningAppsCurrentMonitor": false
+          "reverseScrolling": false,
+          "workspacePaddingCount": 3
         }
       ],
       "centerWidgets": [
@@ -117,10 +111,6 @@
           "id": "clipboard",
           "enabled": true,
           "overflowMode": "section"
-        },
-        {
-          "id": "deviceBatteries",
-          "enabled": true
         },
         {
           "id": "systemTray",
@@ -521,8 +511,8 @@
       "cursorHideTimeout": 0
     }
   },
-  "matugenScheme": "scheme-vibrant",
-  "matugenSpec": "2021",
+  "matugenScheme": "scheme-neutral",
+  "matugenSpec": "2025",
   "matugenSeedColor": "",
   "osdAlwaysShowValue": false,
   "osdPosition": 5,
@@ -921,5 +911,7 @@
   ],
   "lockScreenShowPowerActions": true,
   "lockScreenVideoEnabled": false,
-  "osdMicMuteEnabled": true
+  "osdMicMuteEnabled": true,
+  "iconThemeDark": "MoreWaita",
+  "audioShowStreamDevices": false
 }

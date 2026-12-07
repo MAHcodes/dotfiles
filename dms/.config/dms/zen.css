@@ -1,50 +1,50 @@
 /* DMS Matugen Zen Browser Theme */
 :root {
-  --zen-primary-color: #930009 !important;
-  --toolbarbutton-icon-fill: #ffb4aa !important;
-  --toolbar-field-color: #f9dcd8 !important;
-  --tab-selected-textcolor: #ffb4aa !important;
-  --toolbar-color: #f9dcd8 !important;
-  --arrowpanel-color: #f9dcd8 !important;
-  --arrowpanel-background: #2b1c1a !important;
-  --sidebar-text-color: #f9dcd8 !important;
-  --zen-main-browser-background: #1e100e !important;
-  --zen-main-browser-background-toolbar: #1e100e !important;
+  --zen-primary-color: #49454e !important;
+  --toolbarbutton-icon-fill: #cac4cf !important;
+  --toolbar-field-color: #e9e4e7 !important;
+  --tab-selected-textcolor: #cac4cf !important;
+  --toolbar-color: #e9e4e7 !important;
+  --arrowpanel-color: #e9e4e7 !important;
+  --arrowpanel-background: #1a191b !important;
+  --sidebar-text-color: #e9e4e7 !important;
+  --zen-main-browser-background: #0f0e0f !important;
+  --zen-main-browser-background-toolbar: #0f0e0f !important;
 }
 
 #zen-browser-background {
-  --zen-main-browser-background: #1e100e !important;
+  --zen-main-browser-background: #0f0e0f !important;
   --zen-background-opacity: 1 !important;
 }
 
 #zen-toolbar-background {
-  --zen-main-browser-background-toolbar: #1e100e !important;
+  --zen-main-browser-background-toolbar: #0f0e0f !important;
   --zen-background-opacity: 1 !important;
 }
 
 .sidebar-placesTree {
-  background-color: #2b1c1a !important;
+  background-color: #1a191b !important;
 }
 
 #zen-workspaces-button {
-  background-color: #2b1c1a !important;
+  background-color: #1a191b !important;
 }
 
 #TabsToolbar {
-  background-color: #1e100e !important;
+  background-color: #0f0e0f !important;
 }
 
 .urlbar-background {
-  background-color: #2b1c1a !important;
+  background-color: #1a191b !important;
 }
 
 .urlbar-input::selection {
-  color: #690004 !important;
-  background-color: #ffb4aa !important;
+  color: #423f48 !important;
+  background-color: #cac4cf !important;
 }
 
 .urlbarView-url {
-  color: #dcc0bd !important;
+  color: #aeaaad !important;
 }
 
 toolbar .toolbarbutton-1 {
@@ -55,69 +55,69 @@ toolbar .toolbarbutton-1 {
         .toolbarbutton-text,
         .toolbarbutton-badge-stack
       ) {
-      fill: #ffb4aa
+      fill: #cac4cf
     }
   }
 }
 
 .identity-color-blue {
-  --identity-tab-color: #ffbfb6 !important;
-  --identity-icon-color: #ffbfb6 !important;
+  --identity-tab-color: #dfd9e3 !important;
+  --identity-icon-color: #dfd9e3 !important;
 }
 
 .identity-color-turquoise {
-  --identity-tab-color: #ffb4aa !important;
-  --identity-icon-color: #ffb4aa !important;
+  --identity-tab-color: #cac4cf !important;
+  --identity-icon-color: #cac4cf !important;
 }
 
 .identity-color-green {
-  --identity-tab-color: #b8ffa5 !important;
-  --identity-icon-color: #b8ffa5 !important;
+  --identity-tab-color: #a1f8b6 !important;
+  --identity-icon-color: #a1f8b6 !important;
 }
 
 .identity-color-yellow {
-  --identity-tab-color: #ffeea5 !important;
-  --identity-icon-color: #ffeea5 !important;
+  --identity-tab-color: #ffe8a5 !important;
+  --identity-icon-color: #ffe8a5 !important;
 }
 
 .identity-color-orange {
-  --identity-tab-color: #ffe472 !important;
-  --identity-icon-color: #ffe472 !important;
+  --identity-tab-color: #ffdb72 !important;
+  --identity-icon-color: #ffdb72 !important;
 }
 
 .identity-color-red {
-  --identity-tab-color: #ffa09f !important;
-  --identity-icon-color: #ffa09f !important;
+  --identity-tab-color: #ff9fb0 !important;
+  --identity-icon-color: #ff9fb0 !important;
 }
 
 .identity-color-pink {
-  --identity-tab-color: #ffcac3 !important;
-  --identity-icon-color: #ffcac3 !important;
+  --identity-tab-color: #faf5ff !important;
+  --identity-icon-color: #faf5ff !important;
 }
 
 .identity-color-purple {
-  --identity-tab-color: #930009 !important;
-  --identity-icon-color: #930009 !important;
+  --identity-tab-color: #49454e !important;
+  --identity-icon-color: #49454e !important;
 }
 
 #zen-appcontent-navbar-container {
-  background-color: #1e100e !important;
+  background-color: #0f0e0f !important;
 }
 
 #PanelUI-menu-button .toolbarbutton-icon,
 #downloads-button .toolbarbutton-icon,
 #unified-extensions-button .toolbarbutton-icon {
-  fill: #ffb4aa !important;
-  color: #ffb4aa !important;
+  fill: #cac4cf !important;
+  color: #cac4cf !important;
 }
 
 #PanelUI-menu-button .toolbarbutton-badge-stack,
 #downloads-button .toolbarbutton-badge-stack,
 #unified-extensions-button .toolbarbutton-badge-stack {
-  fill: #ffb4aa !important;
-  color: #ffb4aa !important;
+  fill: #cac4cf !important;
+  color: #cac4cf !important;
 }
 
 toolbar .toolbarbutton-1 > .toolbarbutton-icon {
-  fill: #ffb4aa !important;
+  fill: #cac4cf !important;
 }

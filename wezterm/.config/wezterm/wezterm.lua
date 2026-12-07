@@ -34,7 +34,7 @@ return {
 			family = "Google Sans Code",
 		},
 		{
-			family = "MonaspiceNe Nerd Font",
+			family = "MonaspiceNe Nerd Font Mono",
 			-- harfbuzz_features = { 'ss01', 'ss02', 'ss03', 'ss04', 'ss05', 'ss06', 'ss07', 'ss08', 'calt', 'dlig' },
 		},
 		{

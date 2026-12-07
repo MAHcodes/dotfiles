@@ -19,6 +19,7 @@ coprs:
   - duxlabs/dms
   - duxlabs/dux-repo
   - pennbauman/ports
+  - rivenirvana/morewaita-icon-theme
   - sneexy/zen-browser
   - yalter/niri
   - zeno/scrcpy
@@ -95,13 +96,16 @@ packages:
   - langpacks-en
   - less
   - lf
+  - librsvg2-tools
   - libva-nvidia-driver
   - libva-utils
   - libwayland-server
   - make
   - man-db
   - matugen
+  - morewaita-icon-theme
   - mpv
+  - ncdu
   - ncurses
   - neovim
   - NetworkManager
@@ -113,6 +117,7 @@ packages:
   - openssh-clients
   - openssh-server
   - parted
+  - playerctl
   - plymouth
   - policycoreutils
   - prefixdevname
@@ -174,6 +179,7 @@ stow_packages:
   - niri
   - nvim
   - pulsemixer
+  - scripts
   - tmux
   - tmux-sessionizer
   - zsh
