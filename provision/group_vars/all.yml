@@ -149,8 +149,10 @@ packages:
   - vazirmatn-vf-fonts
   - vim-minimal
   - wf-recorder
+  - wl-clipboard
   - wl-mirror
   - wpa_supplicant
+  - wtype
   - xdg-desktop-portal-gnome
   - xdg-desktop-portal-gtk
   - xorg-x11-drv-nvidia-580xx

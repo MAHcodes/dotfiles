@@ -421,7 +421,7 @@
   "dankLauncherV2Size": "compact",
   "appLauncherGridColumns": 4,
   "spotlightSectionViewModes": {
-    "apps": "grid"
+    "apps": "list"
   },
   "dashTabs": [
     {

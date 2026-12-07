@@ -14,8 +14,14 @@ binds {
     Mod+Space hotkey-overlay-title="Application Launcher" {
         spawn "dms" "ipc" "call" "spotlight" "toggle";
     }
-    Alt+Space hotkey-overlay-title="Spotlight Bar" {
+    Mod+Alt+Space hotkey-overlay-title="Spotlight Bar" {
         spawn "dms" "ipc" "call" "spotlight-bar" "toggle";
+    }
+    Alt+Space hotkey-overlay-title="Toggle Hex" {
+        spawn "hex" "dictation" "toggle";
+    }
+    Alt+V hotkey-overlay-title="Hex Paste" {
+        spawn "hex" "paste-last";
     }
     Mod+V hotkey-overlay-title="Clipboard Manager" {
         spawn "dms" "ipc" "call" "clipboard" "toggle";
@@ -64,7 +70,13 @@ binds {
     XF86AudioMute allow-when-locked=true {
         spawn "dms" "ipc" "call" "audio" "mute";
     }
+    Mod+Shift+M allow-when-locked=true {
+        spawn "dms" "ipc" "call" "audio" "mute";
+    }
     XF86AudioMicMute allow-when-locked=true {
+        spawn "dms" "ipc" "call" "audio" "micmute";
+    }
+    Mod+Alt+M allow-when-locked=true {
         spawn "dms" "ipc" "call" "audio" "micmute";
     }
     XF86AudioPause allow-when-locked=true {
