@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=FormCel
+Comment=Spreadsheets on your own machine, with Excel files in and out.
+Exec="/home/ali/.local/share/formportal/apps/formcel/stable/0.50.0/formcel-0.50.0-linux-x64.AppImage" %U
+TryExec=/home/ali/.local/share/formportal/apps/formcel/stable/0.50.0/formcel-0.50.0-linux-x64.AppImage
+Icon=ai.nodemode.formcel
+Categories=Office;Spreadsheet;
+StartupWMClass=formcel-desktop
+Terminal=false
+X-FormAI-AppImage=/home/ali/.local/share/formportal/apps/formcel/stable/0.50.0/formcel-0.50.0-linux-x64.AppImage

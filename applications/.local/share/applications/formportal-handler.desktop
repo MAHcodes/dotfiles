@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=FormPortal
+Terminal=false
+NoDisplay=true
+MimeType=x-scheme-handler/formai
+Exec="/home/ali/Applications/formportal-0.80.0-linux-x86_64.AppImage" %u

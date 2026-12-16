@@ -41,7 +41,7 @@
           "workspaceIndicatorRoundness": -1,
           "showWorkspaceIndex": false,
           "showWorkspaceName": false,
-          "showWorkspaceApps": true,
+          "showWorkspaceApps": false,
           "workspaceAppIconSizeOffset": 0,
           "showOccupiedWorkspacesOnly": true,
           "maxWorkspaceIcons": 3,
@@ -566,7 +566,7 @@
       "h": 1,
       "small": true,
       "col": 0,
-      "row": 4,
+      "row": 6,
       "deviceName": "backlight:intel_backlight"
     },
     {
@@ -576,7 +576,7 @@
       "h": 1,
       "small": true,
       "col": 4,
-      "row": 3
+      "row": 4
     },
     {
       "id": "wifi",
@@ -600,7 +600,7 @@
       "w": 4,
       "h": 1,
       "col": 4,
-      "row": 2
+      "row": 3
     },
     {
       "id": "audioInput",
@@ -608,7 +608,7 @@
       "w": 4,
       "h": 1,
       "col": 0,
-      "row": 2
+      "row": 3
     },
     {
       "id": "darkMode",
@@ -616,7 +616,7 @@
       "w": 2,
       "h": 1,
       "col": 0,
-      "row": 6
+      "row": 7
     },
     {
       "id": "nightMode",
@@ -624,7 +624,7 @@
       "w": 2,
       "h": 1,
       "col": 2,
-      "row": 6
+      "row": 7
     },
     {
       "id": "doNotDisturb",
@@ -632,7 +632,7 @@
       "w": 2,
       "h": 1,
       "col": 4,
-      "row": 6
+      "row": 7
     },
     {
       "id": "idleInhibitor",
@@ -640,7 +640,7 @@
       "w": 2,
       "h": 1,
       "col": 6,
-      "row": 6
+      "row": 7
     },
     {
       "id": "battery",
@@ -657,7 +657,7 @@
       "h": 1,
       "small": true,
       "col": 0,
-      "row": 7
+      "row": 8
     },
     {
       "id": "edit",
@@ -666,7 +666,7 @@
       "h": 1,
       "small": true,
       "col": 7,
-      "row": 7
+      "row": 8
     },
     {
       "id": "inputVolumeSlider",
@@ -675,7 +675,7 @@
       "h": 1,
       "small": true,
       "col": 0,
-      "row": 3
+      "row": 4
     },
     {
       "id": "brightnessSlider",
@@ -686,7 +686,7 @@
       "instanceId": "mw8dypvbyv7hcs130f4",
       "deviceName": "leds:tpacpi::kbd_backlight",
       "col": 4,
-      "row": 4
+      "row": 6
     },
     {
       "id": "plugin_niriDS",
@@ -695,11 +695,27 @@
       "h": 1,
       "col": 0,
       "row": 5
+    },
+    {
+      "id": "builtin_vpn",
+      "enabled": true,
+      "w": 4,
+      "h": 1,
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "builtin_display_profiles",
+      "enabled": true,
+      "w": 4,
+      "h": 1,
+      "col": 4,
+      "row": 2
     }
   ],
   "dankLauncherV2BorderEnabled": true,
   "spotlightBarShowModeChips": false,
-  "displayProfileAutoSelect": false,
+  "displayProfileAutoSelect": true,
   "interfaceStyle": "expressive",
   "blurLayerOutlineOpacity": 0.12,
   "blurBorderEnabled": true,
@@ -913,5 +929,8 @@
   "lockScreenVideoEnabled": false,
   "osdMicMuteEnabled": true,
   "iconThemeDark": "MoreWaita",
-  "audioShowStreamDevices": false
+  "audioShowStreamDevices": false,
+  "wellbeingAppLimits": {
+    "net.lutris.Lutris": 60
+  }
 }

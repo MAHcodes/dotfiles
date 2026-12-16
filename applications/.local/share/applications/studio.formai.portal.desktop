@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=FormPortal
+Comment=One place to install, open and update every FormAI app.
+Exec="/home/ali/Applications/formportal-0.80.0-linux-x86_64.AppImage" %U
+TryExec=/home/ali/Applications/formportal-0.80.0-linux-x86_64.AppImage
+Icon=studio.formai.portal
+Categories=Utility;PackageManager;
+StartupWMClass=formportal
+Terminal=false
+X-FormAI-AppImage=/home/ali/Applications/formportal-0.80.0-linux-x86_64.AppImage

@@ -12,6 +12,7 @@ just = "latest"
 lua = "latest"
 opencode = { version = "latest", allow_builds = ["@opencode/cli"] }
 pi = "latest"
+pnpm = "latest"
 rust = "latest"
 tmux = "latest"
 uv = "latest"
