@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Tandem
+Comment=Use an Android phone as a second monitor
+Exec=/home/ali/.local/bin/tandem
+Icon=video-display
+Terminal=true
+Categories=Utility;
